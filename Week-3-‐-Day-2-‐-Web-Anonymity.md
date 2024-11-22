@@ -1,10 +1,26 @@
-# 
+# Web Layers
 
 
 
+![Introduction](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Introduction.png)
+
+## Surface Web
 
 
 
+![Surface Web](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Surface%20Web.png)
+
+## Deep Web
+
+
+
+![Deep Web](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Deep%20Web.png)
+
+## Dark Web
+
+
+
+![Dark Web](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Dark%20Web.png)
 
 ## Consider the Real World Scenario
 
@@ -14,33 +30,33 @@
 
 a
 
-A. 
+A. Deep Web
 
-B. 
+B. Dark Web
 
-C. 
+C. Surface Web
 
-D. 
+D. None of the above
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
 a
 
-A. 
+A. Deep Web
 
-B. 
+B. Dark Web
 
-C. 
+C. Surface Web
 
-D. 
+D. None of the above
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  A
   </pre>
 </details>
 
@@ -48,7 +64,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -56,11 +72,29 @@ a
 
 
 
-# 
+# Proxy
 
 
 
+## Proxy Types
 
+
+
+## Web Proxy
+
+
+
+![Web Proxy](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Web%20Proxy.png)
+
+## Web Proxy Advantages and Features
+
+
+
+## Free Web Proxy Services
+
+
+
+## Paid Web Proxy Services
 
 
 
@@ -72,33 +106,33 @@ a
 
 a
 
-A. 
+A. Concealing the user's IP address.
 
-B. 
+B. Storing copies of frequently accessed web pages to speed up web access.
 
-C. 
+C. Blocking specific websites or content.
 
-D. 
+D. Intercepting communications between the client and the server.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
 a
 
-A. 
+A. Caching Proxy
 
-B. 
+B. Anonymizing Proxy
 
-C. 
+C. Filtering Proxy
 
-D. 
+D. Interception Proxy
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -106,7 +140,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - 
   </pre>
 </details>
 
@@ -114,11 +148,36 @@ a
 
 
 
-# 
+# VPN
 
 
 
+## Basic VPN Types
 
+
+
+## Anonymity with VPN
+
+
+
+![Anonymity with VPN](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Anonymity%20with%20VPN.png)
+
+## Anonymity with VPN Advantages and Features
+
+
+
+## VPN vs Proxy
+
+| Feature | VPN | Proxy |
+| :--- | :--- | :--- |
+| Anonymity Level |  |  |
+| Security |  |  |
+| Geo-Restrictions |  |  |
+| Speed |  |  |
+| Data Encryption |  |  |
+| Cost |  |  |
+
+## VPN Protocols
 
 
 
@@ -130,33 +189,33 @@ a
 
 a
 
-A. 
+A. Remote Access VPN
 
-B. 
+B. Anonymity VPN
 
-C. 
+C. Site-to-Site VPN
 
-D. 
+D. Personal VPN
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
 a
 
-A. 
+A. They allow for data storage.
 
-B. 
+B. They mask the user's real IP address, maintaining online anonymity.
 
-C. 
+C. They speed up the internet connection.
 
-D. 
+D. They block malicious websites.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -164,7 +223,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -172,14 +231,39 @@ a
 
 
 
-# 
+# Tor and Darknet
 
 
 
+## Three Layers of Tor Network
 
 
 
+![Three Layers of Tor Network](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Three%20Layers%20of%20Tor%20Network.png)
 
+## Nodes in Tor Network
+
+
+
+## Tor Browser
+
+
+
+![Tor Browser](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Tor%20Browser.png)
+
+## Onion Services
+
+
+
+## Onion Addresses
+
+
+
+## Hidden Wiki
+
+
+
+![Hidden Wiki](https://github.com/Justin-Boyd/SEH/blob/main/Images/Weeks/Week%203/Hidden%20Wiki.png)
 
 ## Consider the Real World Scenario
 
@@ -189,33 +273,33 @@ a
 
 a
 
-A. 
+A. Speeding up internet connection.
 
-B. 
+B. Enhancing online privacy and freedom.
 
-C. 
+C. Blocking websites.
 
-D. 
+D. Data storage.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
 a
 
-A. 
+A. Middle (Relay) Node
 
-B. 
+B. Exit Node
 
-C. 
+C. Entry (Guard) Node
 
-D. 
+D. Directory Node
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
@@ -223,7 +307,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - 
   </pre>
 </details>
 
